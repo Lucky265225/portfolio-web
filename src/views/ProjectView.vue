@@ -16,7 +16,7 @@ const projects = ref([
 
 <template>
   
-    <div class="min-h-screen bg-bgLight-02 px-10 pt-12
+    <div class="min-h-screen bg-bgLight-02 px-4 md:px-10 py-12
     dark:bg-bgDark-01 dark:text-white">
 
         <div>

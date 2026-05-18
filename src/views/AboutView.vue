@@ -41,14 +41,14 @@ const skills = ref([
         <div class="flex flex-col gap-5">
             <h1 class="font-bold text-3xl">SKILLS</h1>
             <div class="grid gird-cols-1 md:grid-cols-2 gap-5">
-                <div v-for="skill in skills" class="h-32 p-5 bg-white flex flex-col justify-around rounded-2xl shadow-md
+                <div v-for="skill in skills" class="min-h-32 p-5 bg-white flex flex-col justify-around rounded-2xl shadow-md
                 transition duration:200 hover:-translate-y-2
                 dark:bg-bgDark-02">
                     <div class="flex gap-3 items-end">
                         <img :src="skill.img" alt="" class="size-6">
                         <h3 class="text-xl font-bold">{{ skill.title }}</h3>
                     </div>
-                    <div class="flex gap-3">
+                    <div class="flex flex-wrap gap-3">
                         <h5 v-for="dev in skill.dev" class="text-primary border border-secondary px-3 py-1 rounded-2xl 
                         transition duration-200 hover:bg-secondary hover:text-white
                         dark:text-white">{{ dev }}</h5>
