@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Saira+Stencil+One&display=swap");
+
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme{
+    --color-primary : oklch(45.7% 0.24 277.023);
+    --color-secondary : oklch(78.5% 0.115 274.713);
+
+    --color-bgLight-02 : oklch(98.5% 0.002 247.839);
+    --color-textGray-01 : oklch(70.4% 0.04 256.788);
+
+
+}
+
+@layer components{
+    .font-primary{
+        font-family: "Saira Stencil One", sans-serif;
+        font-style: normal;
+    }
+    
+    .flex-content-card{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap:5px;
+    }
+}
+
