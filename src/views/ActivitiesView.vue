@@ -24,10 +24,11 @@ const activities = ref([
 
 <template>
   
-    <div class="min-h-screen bg-bgLight-02 px-10 py-12">
+    <div class="min-h-screen bg-bgLight-02 px-4 md:px-10 py-12
+    dark:text-white dark:bg-bgDark-01">
         <h1 class="mb-5 text-3xl font-bold">Activities</h1>
         <!-- container of Activities -->
-        <div class="grid grid-cols-3 gap-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
             <CardActivity 
             v-for="activity in activities"
             :activity="activity"/>

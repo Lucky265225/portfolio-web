@@ -21,15 +21,17 @@ const contacts = ref([
 
 <template>
   
-    <div class="min-h-screen bg-bgLight-02 px-10 pt-12">
+    <div class="min-h-screen bg-bgLight-02 px-10 py-12
+    dark:bg-bgDark-01 dark:text-white">
         <div class="flex flex-col gap-5">
             <h1 class="text-3xl font-bold">CONTACT</h1>
-            <div class="flex gap-10">
+            <div class="flex flex-col md:flex-row gap-10">
                 <div class="basis-1/2 flex flex-col gap-5">
                     <a :href="contact.link" :target="contact.link ? '_blank' : null"
                     v-for="contact in contacts">
                         <div class="w-full flex gap-2 p-3 bg-white rounded-2xl shadow-md text-lg
-                        transition duration-200 hover:scale-105 hover:bg-secondary hover:text-white">
+                        transition duration-200 hover:scale-105 hover:bg-secondary hover:text-white
+                        dark:bg-bgDark-02">
                             <h2 class="font-bold">{{ contact.title }}</h2>
                             <p>:</p>
                             <p>{{ contact.des }}</p>

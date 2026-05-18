@@ -17,9 +17,10 @@ const skills = ref([
 
 <template>
   
-    <div class="min-h-screen bg-bgLight-02 px-10 pt-12 pb-12 flex flex-col gap-10">
+    <div class="min-h-screen bg-bgLight-02 px-4 md:px-10 pt-12 pb-12 flex flex-col gap-10
+    dark:bg-bgDark-01 dark:text-white">
         <!-- short bio -->
-        <div class="flex justify-start items-center gap-10">
+        <div class="flex flex-col-reverse md:flex-row justify-start items-center gap-10">
             <div class="basis-1/2 flex flex-col gap-5">
                 <h1 class="text-3xl font-bold">Hello! My name is Jackapong</h1>
                 <p class="font-medium text-xl text-textGray-01">
@@ -39,16 +40,18 @@ const skills = ref([
         <!-- skill -->
         <div class="flex flex-col gap-5">
             <h1 class="font-bold text-3xl">SKILLS</h1>
-            <div class="grid grid-cols-2 gap-5">
+            <div class="grid gird-cols-1 md:grid-cols-2 gap-5">
                 <div v-for="skill in skills" class="h-32 p-5 bg-white flex flex-col justify-around rounded-2xl shadow-md
-                transition duration:200 hover:-translate-y-2">
+                transition duration:200 hover:-translate-y-2
+                dark:bg-bgDark-02">
                     <div class="flex gap-3 items-end">
                         <img :src="skill.img" alt="" class="size-6">
                         <h3 class="text-xl font-bold">{{ skill.title }}</h3>
                     </div>
                     <div class="flex gap-3">
                         <h5 v-for="dev in skill.dev" class="text-primary border border-secondary px-3 py-1 rounded-2xl 
-                        transition duration-200 hover:bg-secondary hover:text-white">{{ dev }}</h5>
+                        transition duration-200 hover:bg-secondary hover:text-white
+                        dark:text-white">{{ dev }}</h5>
                     </div>
                 </div>
             </div>

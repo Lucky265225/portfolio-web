@@ -16,11 +16,12 @@ const projects = ref([
 
 <template>
   
-    <div class="min-h-screen bg-bgLight-02 px-10 pt-12">
+    <div class="min-h-screen bg-bgLight-02 px-10 pt-12
+    dark:bg-bgDark-01 dark:text-white">
 
         <div>
             <h1 class="mb-5 text-3xl font-bold">Projects</h1>
-            <div class="grid grid-cols-2 gap-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
                 <CardProject v-for="project in projects"
                 :project="project"/>
             </div>

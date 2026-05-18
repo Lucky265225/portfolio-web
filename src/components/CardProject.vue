@@ -8,19 +8,20 @@ defineProps({
 
 <template>
   
-    <div class="min-h-64 w-full flex bg-white rounded-3xl shadow-xl
-    transition duration-200 hover:-translate-y-2">
+    <div class="min-h-64 w-full flex flex-col md:flex-row bg-white rounded-3xl shadow-xl
+    transition duration-200 hover:-translate-y-2
+    dark:bg-bgDark-02">
         <div class="basis-1/2 p-3">
             <img :src="project.img" alt="" class="h-full w-full object-cover rounded-3xl ring-2 ring-secondary">
         </div>
-        <div class="basis-1/2 p-5 flex flex-col justify-between">
+        <div class="basis-1/2 p-3 md:p-5 flex flex-col gap-2 justify-between">
             <div class="flex-content-card">
                 <h3 class="font-medium">Project Name :</h3>
                 <p>{{ project.name }}</p>
             </div>
-            <div class="flex-content-card">
-                <h3 class="font-medium">Description :</h3>
-                <p>{{ project.desc }}</p>
+            <div>
+                <h3 class="font-medium inline pr-1">Description :</h3>
+                <span>{{ project.desc }}</span>
             </div>
             <div class="flex-content-card">
                 <h3 class="font-medium">Tech Stack :</h3>

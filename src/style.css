@@ -8,6 +8,9 @@
     --color-primary : oklch(45.7% 0.24 277.023);
     --color-secondary : oklch(78.5% 0.115 274.713);
 
+    --color-bgDark-01 : oklch(29.3% 0.066 243.157);
+    --color-bgDark-02 : oklch(39.1% 0.09 240.876);
+
     --color-bgLight-02 : oklch(98.5% 0.002 247.839);
     --color-textGray-01 : oklch(70.4% 0.04 256.788);
 

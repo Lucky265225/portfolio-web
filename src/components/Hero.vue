@@ -10,7 +10,8 @@
             </div>
             <div class="font-bold text-xl flex flex-col items-center gap-5 
             transition duration-300 hover:text-primary hover:scale-110
-            md:text-3xl">
+            md:text-3xl
+            dark:text-white">
                 <h1>JACKAPONG KARAPINVONG</h1>
                 <h1>IT Student</h1>
                 <h1>FULL STACK DEVELOPER</h1>

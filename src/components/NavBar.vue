@@ -3,13 +3,24 @@ import { ref } from 'vue';
 import Hamburger from './Hamburger.vue';
 
 const hamburgerOpen = ref(false)
+const darkMode = ref(false)
+
+const toggleDarkMode = () => {
+  darkMode.value = !darkMode.value
+
+  document.documentElement.classList.toggle(
+    'dark',
+    darkMode.value
+  )
+}
 
 </script>
 
 
 <template>
 
-    <header class="px-10 py-5 bg-white/90 sticky top-0 w-auto z-50">
+    <header class="px-10 py-5 bg-white/90 sticky top-0 w-auto z-50
+    dark:bg-black/90 dark:text-white">
         <nav class="flex justify-between items-center">
             <!-- logo -->
             <div>
@@ -30,19 +41,33 @@ const hamburgerOpen = ref(false)
             <!-- Name -->
             <div class="flex items-center gap-5">
                 <!-- darkmode -->
-                <div class="p-2 ring-2 ring-black rounded-2xl cursor-pointer select-none">
-                    <img src="../assets/icons/sun.png" alt="" class="size-6">
+                <div>
+                    <div class="p-2 ring-2 ring-black rounded-2xl cursor-pointer select-none"
+                    v-if="!darkMode"
+                    @click="toggleDarkMode">
+                        <img src="../assets/icons/moon.png" alt="" class="size-6">
+                    </div>
+                    <!-- lightmode -->
+                    <div class="p-2 ring-2 ring-black rounded-2xl cursor-pointer select-none
+                    dark:ring-white dark:bg-white"
+                    v-if="darkMode"
+                    @click="toggleDarkMode">
+                        <img src="../assets/icons/sun.png" alt="" class="size-6">
+                    </div>
                 </div>
                 <!-- hamburger -->
                 <div class="block md:hidden"
-                @click="!hamburgerOpen">
-                    <img src="../assets/icons/hamburger.png" alt=""
-                    class="h-8 cursor-pointer select-none">
+                @click="hamburgerOpen = !hamburgerOpen">
+                    <img src="../assets/icons/hamburger.svg" alt=""
+                    class="h-8 cursor-pointer select-none"
+                    :class="!darkMode ? 'invert' : ''">
                 </div>
             </div>
         </nav>
 
-        <Hamburger v-if="hamburgerOpen = !hamburgerOpen"/>
+        <Hamburger
+        :hamburgerOpen="hamburgerOpen"
+        @close="hamburgerOpen = false"/>
 
     </header>
         
